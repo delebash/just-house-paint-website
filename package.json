@@ -30,7 +30,6 @@
   },
   "justSite": {
     "appRepo": "delebash/just-house-paint",
-    "appDir": "../just-house-paint",
     "siteRepo": "delebash/just-house-paint-website"
   }
 }
