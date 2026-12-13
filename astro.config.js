@@ -44,8 +44,8 @@ export default defineConfig({
     starlight({
       title: "Just House Paint",
       description: "Just House Paint's user documentation.",
-      logo: { src: "./src/assets/mark.svg", replacesTitle: false },
-      favicon: "/favicon.svg",
+      logo: { src: "./src/assets/mark.png", replacesTitle: false },
+      favicon: "/favicon.png",
       customCss: ["./src/styles/fonts.css", "./src/styles/starlight-brand.css"],
       sidebar: docsSidebar(),
       head: [{ tag: "script", content: THEME_BRIDGE }],
